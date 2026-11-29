@@ -197,3 +197,50 @@ Only Job Sheet 5-1 and Task Sheet 5.2-1 have the learner operating the RoV hand 
 | 63 | PCC ↔ procedure mapping | m3 |
 | 69 | Steps sequenced | M1 |
 | 70 | Safety/PPE addressed | M1, m1 |
+
+## Fix Log (Rev 01)
+
+- **Applied to:** `CS-AFF611320_Perform_Land_Preparation_CBLM.docx` (Revision No. 01, Date Developed November 2026, file dates 2026-11-29), `CS-AFF611320_Perform_Land_Preparation_CLM.docx`, and `UC_HANDOFF_Inbred_Rice_Production_Level_II_Perform_Land_Preparation_v2.md`. The v2 handoff replaces v1, which was removed from the folder and remains in git history.
+- **Method:** the build-script sources were edited, and the documents were rebuilt with `make.sh`, `clm.py` and `handoff.py`. The docx files were not hand-patched. The Rev 00 scripts are backed up in `scratchpad/core320_rev00_backup/`.
+- **PC wording:** all 13 PCs are unchanged and verbatim. The authorship fields are still blank.
+
+### Results of the rebuild checks
+
+| Check | Result |
+|---|---|
+| docx validation (CBLM and CLM) | PASSED |
+| Rendered length | 189 pp: 5 front matter, 184 body. Was 184 pp |
+| TOC | 46 entries, 0 mismatches against the rendered PDF |
+| Arithmetic | 87 computations recomputed in Python, 0 failures |
+| Answer keys, recounted from the final docx | A 38 / B 39 / C 38 / D 39. 0 consecutive repeats. The highest letter share is 25.3%. Every Self-Check uses at least 3 letters |
+| Handoff register | 154/154 rows match the docx |
+
+### Status of each finding
+
+| Finding | Status | Location / what changed |
+|---|---|---|
+| **M1** Hand-tractor safety sequence, TS 5.2-1 | **Fixed** | **TS 5.2-1, steps 4–15** now run: logbook check → hitch the plow with the engine off → check the belt guard and other guards (new step; it is the basis for the PCC guard item) → PPE and vest → tuck in loose clothing → clear people from the path → start in neutral with the clutch disengaged → walk in low gear with the plow raised → cross the dike straight on → clear the paddy → lower the plow and set the depth → engage the clutch. The safety reminder now says implements are hitched only with the engine off.<br>**PCC 5.2-1** was re-ordered to match the steps, with 3 new criteria (hitch with the engine off, clear the path, walk with the plow raised): 28 criteria. |
+| M1 (Job Sheet 5-1) | **Fixed** | **JS 5-1, steps 30–39** add: hitch the plow with the engine off (with a reference to TS 5.2-1), the guard check, PPE and vest, clear the path, neutral start, walk in low gear with the plow raised, cross the dike straight on at the ramp, clear the paddy, set the depth. The harrow and leveler are also hitched with the engine off (steps 45 and 49).<br>**PCC 5-1** adds hitching, the guard check and dike crossing (36 criteria). |
+| M1 / m8 Internal Audit #15 | **Fixed** | The wording now describes the corrected sequence and the PPE/plank-first rule. |
+| **m1** PPE or plank after the hazard | **Fixed** | **TS 5.2-2:** PPE is now step 1, before stump removal. PCC 5.2-2 puts boots first and adds "gloves before removing stumps and stones".<br>**JS 5-1:** boots, gloves and hat are now step 4, before tool preparation; the dust mask is step 11, before clearing.<br>**JS 5-2:** boots, gloves and hat are now step 5, before sharpening; the dust mask is step 9, before clearing.<br>**TS 5.3-1:** the plank step is now step 7, before all repair steps, and PCC #8 was moved to match. |
+| **m2** Fuel and work-rate figures inconsistent | **Fixed; flagged for expert validation** | One example set is now used throughout: about 1 L diesel per machine-hour; plowing about 500 m²/h; each two-direction harrowing about 1,250 m²/h; leveling about 2,500 m²/h. That gives about 40 machine-hours and 40 L/ha for full wet preparation. Changes by sheet:<br>• IS 5.1-4: 2 h for 1,000 m², stated as about 20 L/ha for plowing alone and about 40 L/ha in total.<br>• IS 5.2-2: worked example 1 + 0.4 + 0.4 + 0.2 = 2.0 machine-hours on 500 m². Self-Check item changed to 1,750 m² ÷ 500 = 3.5 h.<br>• IS 5.1-7: Provider B fuel is now 40 L/ha.<br>• IS 5.3-3: own tractor on 0.5 ha uses 20 h and 20 L. The logbook entry and its Self-Check option were changed to 2.5 h / 2.5 L.<br>All dependent totals were recomputed in `calc_check.py`, and the figures are listed in Assumptions and Flags for the expert. |
+| m2 Custom rates | **Fixed; flagged** | **Package rates (IS 5.1-7):** A PHP 8,500/ha, B PHP 7,000/ha plus fuel, C PHP 8,000/ha. Totals are 6,800 / 7,520 / 6,400; A is still the best on-time offer.<br>**Self-Check 5.1-7:** PHP 8,200/ha × 0.6 = PHP 4,920.<br>**IS 5.3-2 closing:** rate PHP 8,500/ha, extra pass PHP 2,000/ha, advance PHP 2,000, deduction PHP 500. Final payment is PHP 4,375.<br>**IS 5.3-3:** service PHP 2,125, total PHP 4,105, PHP 16,420/ha. Own tractor PHP 2,900 vs hired PHP 4,250.<br>All are labelled illustrative, to be confirmed by the industry expert. |
+| **m3** PCC with no matching step | **Fixed** | PCC 5-2 #1 is now "Did I sketch the paddies from the top down?", which matches step 1. The PCC 5.2-1 guard criterion now maps to step 6. |
+| **m4** Two-object PCC criteria | **Fixed** | **5.1-2:** #3 split into dikes and farm ditch; #11 split into broken glass and other trash; the burrow/crack/low-section criterion reworded to "each dike defect I found".<br>**5.1-3:** #18 split into canvass form and job order copy.<br>**5.3-3:** split into lot name and lot area, with matching steps.<br>**5-2:** yoke and harness split, and the step split to match.<br>Reviewed and kept as single observables: "high and low spots" (one levelness check), "stumps and stones", "edges and corners", "damage type and location" (one log entry). |
+| **m5** TS 5.3-4 Performance Objective | **Fixed** | Now reads "…clean the work area and dispose of the wastes in accordance with good housekeeping practices (5S), waste management practices and RA 9003." All 14 objectives use "in accordance with". |
+| **m6** Patterned answer keys | **Fixed** | The keys were re-drawn with a seeded constrained sequence (`c_meta.key_sequence`): no consecutive repeats across all 154 items, no ABAB runs, 38 or 39 of each letter, and at least 3 letters per Self-Check. Answer Keys and rationales follow the items, and the handoff register (Section 4) was regenerated. The correct option is the single longest option in 30/154 items (19%), unchanged. |
+| **m7** Implausible distractors | **Fixed** | • 5.1-7 "provider's family background" → "The rate per hectare the provider usually charges".<br>• 5.1-7 "color of the tractor" item: all three distractors replaced with "area of the field", "rate per hectare", "location of the field".<br>• 5.2-2 → "The soil becomes too hard for the plow by midday".<br>• 5.3-4 → "To make soil slide off more easily at the next use".<br>• 5.2-4 → "It is light brown and firm but has sunk below the water". |
+| **m8** Internal Audit overstatements | **Fixed** | #14 now cites the split criteria and the PCC/step re-check, #15 is rewritten (see M1), and #9 reports adjacency as a computed value. |
+| **m9** Proposed hours | **Fixed** | The rate is 1.0 h per IS with its Self-Check (was 0.75). The new total is **83 h**: LO1 21, LO2 20, LO3 12, Job Sheets 30. Per-IS, per-Task-Sheet and per-Job-Sheet times are shown in:<br>• Module Content (Nominal Duration)<br>• each LO Summary (Proposed Hours)<br>• the Learning Experiences rows<br>• the CLM hours column<br>• Assumptions and Flags<br>• handoff Section 2<br>The hours are still marked "proposed, verify against CBC". |
+| **m10** "kuliglig" in IS 5.1-3 | **Fixed** | Now reads "floating tiller (turtle-type tiller)". No other occurrence. |
+| **m11** List of Competencies capitalisation | **Fixed** | Matched to the CS header exactly: the basic and common units are in sentence case as printed, and the core units 13–17 are in title case ("Select Rice Seed Variety" and so on). |
+| Checklist Partials 30, 44a, 54, 63, 69, 70 | **Fixed** | Resolved through M1, m1, m3, m4, m5 and m8 above. |
+
+### Remaining items (not defects; for release or validation)
+
+- **Industry-expert validation is still required for:**
+  - the hand-tractor work rates and fuel use
+  - custom and extra-pass rates, wages and the diesel price
+  - the items already listed in "Notes for industry-expert validation"
+- **TS 5.2-1 length:** it now prints on 3 pp, which is within the 3-page ceiling.
+- **Hours:** 83 h is a proposal and needs CBC confirmation.
