@@ -276,3 +276,46 @@ The Assumptions and Flags section is candid. It covers the CS defects, the PC 4.
 - The 2 kg/100 m² seedbed rate and the 200 kg/ha basal 14-14-14 samples.
 - PNS 141:2019 designation.
 - PalayCheck Key Check wording (current PhilRice edition).
+
+## Fix Log (Rev 01)
+
+- **Date:** 2026-11-29. **Result:** CBLM Revision 01, CLM updated, UC Handoff reissued as v2 (`UC_HANDOFF_Inbred_Rice_Production_Level_II_Establish_Rice_Crops_v2.md`); v1 removed from the folder (kept in git history). The CBLM was rebuilt from the edited source scripts, not hand-patched. Revision 00 scripts are backed up in the scratchpad (`core321_rev00_backup/`).
+- **Page references** below are Revision 01 body pages.
+
+| # | Finding | Status | Where fixed (Rev 01) |
+|---|---|---|---|
+| MJ1 | Mat-tray medium too small for the 0.5 cm cover | **Fixed** | Medium remodelled in Python as fill 81.2 L + cover 20.3 L = 101.5 L, + 5% spillage = 106.6 L, prepared as **108 L (81 L soil + 27 L CRH at 3 : 1)**, with **one-fifth (about 22 L)** set aside for the cover. That leaves 86.4 L for the 81.2 L fill and 21.6 L for the 20.3 L cover. Changed in: IS 6.3-6 (ratio example, mat-tray paragraph, table with new cover and set-aside rows, common errors, image description, Self-Check item 2 now uses 108 L → 81 L), pp. 119–123; TS 6.3-3 (tools, spec table, steps 3, 4 and 7, quality, new PCC criterion "set aside one-fifth"), pp. 130–132; JS 6-3 (job data, new step "set aside about one-fifth", quality checkpoint), p. 221; PCC 6-3 #5 "Did I compute 108 L of medium?"; Assumptions technical values. No "90 L" remains except in the revision note. |
+| m1 | Every Self-Check has exactly 2/2/2/2 | **Fixed** | Per-set patterns are now 3/2/2/1 (21 sets) or 3/3/1/1 (6 sets), none 2/2/2/2, and never three of one letter in a row. Overall A/B/C/D = **53/54/55/54** (max 25.5%), recounted from the final docx. Audit item 6, the Answer-keys assumption and Handoff Section 4 were updated, and the register matches the docx 216/216. |
+| m2 | Drum-seeder rate vs 150 plants/m² target | **Fixed (flagged for expert validation)** | The target is now set per method. Broadcasting at 80 kg/ha: ≥150 plants/m² (≥38 per 0.25 m² frame). Drum seeder at 40 kg/ha: about 100 plants/m², or about 20 plants per meter of row (160 seeds/m² × 0.90 × about 0.70). The IS also states the alternative: a single 150 target would need about 60 kg/ha (240 × 0.9 × 0.7 = 151). Changed in: IS 6.2-2 (text and new target table, p. 51 ff.; SC item 6 now says "broadcast field"); IS 6.2-4 (calibration paragraph); TS 6.2-4 (data row); TS 6.2-5 and JS 6-1 (labelled as the broadcast target); Assumptions. |
+| m3 | IS 6.1-2, 6.1-4, 6.2-6, 6.4-1 at the 2-page floor | **Fixed** | A field-case subtitle and paragraph was added to each: recounting a changed schedule; seed for a 0.75 ha farm at 82% germination; an L-shaped plot; insufficient seedlings. Measured teaching spans are now 2.25 / 2.21 / 2.19 / 2.32 pp. For margin, one paragraph was also added to IS 6.3-4, 6.4-4 and 6.5-4, which measured 2.01. All 27 ISs now measure 2.03–2.50 pp. |
+| m4 | Compound PCC criteria; audit overstated "single-action" | **Fixed** | 11 criteria were split: 6.5-3 #15, 6.5-4 #7, 6-1 (clean/store, complete/sign), 6-2 (soak/incubate, clean/store, complete/sign) and 6-3 (fill/level, soak/incubate, clean/store, complete/sign). The TS 6.5-3 step "Sign and date" was also split. Audit item 9 now reads "415 criteria" and explains the rule (one action; several objects of one action count as one). |
+| m5 | Spill page in PCC 6-2 | **Fixed** | PCCs with more than 24 criteria use tighter table rows (build.py `render_ts`). All 24 PCCs now fit on 1 page, including PCC 6-1/6-2/6-3 with 27/30/30 criteria (pp. 216, 220, 224). |
+| m6 | JS 6-2 PPE after site walk | **Fixed** | The step "Put on your safety gears before going to the field" now comes before "Select the seedbed site". The PCC was reordered to match. |
+| m7 | JS 6-2 sub-plot geometry | **Fixed** | Scenario: four 10 m × 10 m sub-plots (a 20 m × 20 m block), and the fifth learner, helped by the team, plants the 20 m × 5 m strip (100 m²). Step and quality updated (5 × 2,500 = 12,500 hills). |
+| m8 | Seedbed fertilizer given, not computed | **Fixed** | TS 6.3-2 has a new data table with the 2 kg/100 m² recommendation, a new step 1 "compute the 14-14-14 for 20 m²", a quality line 2 ÷ 100 × 20 = 0.4 kg, and a new PCC criterion "Did I compute 0.4 kg…?". JS 6-2 has a job-data row, a compute step, a quality line and a PCC criterion. |
+| m9 | TS 6.2-3 inlet closed after sowing | **Fixed** | New step 3 closes the inlet before broadcasting, and step 15 re-checks it after sowing. PCC: "Did I close the inlet before broadcasting?" plus the post-sowing check. |
+| m10 | Numbered procedures in ISs | **Fixed (converted to descriptive text)** | Rewritten as principle-and-sequence prose, each pointing to the Task Sheet that holds the steps: IS 6.2-2 quadrat (TS 6.2-5); IS 6.2-3 canalet construction (TS 6.2-2) and broadcasting (TS 6.2-3); IS 6.3-2 dapog, retitled "How a Dapog Seedbed Is Made" (knowledge only); IS 6.3-3 wet-bed standards (TS 6.3-4); IS 6.4-1 pulling (TS 6.4-1); IS 6.4-2 crew procedure (TS 6.4-3); IS 6.5-1 replanting (TS 6.5-1). No dapog Task Sheet was added. |
+| m11 | Implausible distractors | **Fixed** | 28 distractors in 23 items were replaced with worker misconceptions. These include all six examples in the QA report, plus items in 6.2-4, 6.2-5, 6.3-2, 6.3-3, 6.3-5, 6.4-4, 6.4-5, 6.5-1, 6.5-2, 6.5-3 and 6.5-4 (source: `sc_fix_r01.py`). Keys and rationales were re-checked. |
+| m12 | Proposed hours light | **Fixed (proposed; verify against CBC)** | The total is now **94 h**: LO1 12, LO2 18, LO3 19 (TS 6.3-5 includes 3 h of daily seedbed visits), LO4 14, LO5 8, Job Sheets 23 (JS 6-1 7 h, JS 6-2 8 h, JS 6-3 8 h; each is about 6 h hands-on plus daily visits). Allocation is per sheet: a table in Assumptions and Flags (p. 231) and Handoff Section 2. Changed in: Module Content, LO Summaries, Job Sheet introduction ("about six hours"), CLM hours column and total. |
+| m13 | Trace tags PCs only; font fallback | **Fixed** | Every IS trace tag in Handoff Section 3 now carries RK K-codes, and all 44 RK items map to exactly one IS (`rk_map.py` asserts this). Glyphs: PCC ☐ boxes were removed (empty YES/NO cells), "(✓)" was replaced by "check mark", and P₂O₅/K₂O were replaced by P2O5/K2O. The Rev 01 PDF embeds only Caladea and Carlito (no FreeSerif or DejaVu). |
+
+**Re-verification (Rev 01)**
+
+- **Document checks**
+  - docx validation PASSED (CBLM and CLM).
+  - Render: 236 PDF pages (front i–v, body 1–231).
+  - **TOC 63/63 entries and footers: 0 mismatches.**
+  - Task Sheets 2 pp, Job Sheets 3 pp, PCCs 1 p.
+- **Arithmetic**
+  - `calc_check.py`: 198 checks, 0 mismatches. This includes the medium model, the drum targets, the new field cases, the JS 6-2 geometry, the seedbed fertilizer and the hours.
+  - About 130 inline expressions were re-evaluated from the final docx: 0 errors. The 7 hits that were flagged are all parser artifacts.
+- **Content checks**
+  - PCs are verbatim (each of the 23 appears at least 3 times).
+  - Authorship is blank. Created and modified dates are 2026-11-29. Revision No. 01.
+
+**Remaining / not fixed**
+
+- The drum-seeder target (about 100 plants/m²), the 70% establishment assumption, and the 0.5 cm cover and 5% spillage values are new technical values that need industry-expert validation, together with the list above.
+- Hours remain proposed until checked against a CBC.
+- Three Task Sheets (6.3-1, 6.3-4, 6.5-3) end with a short second page that holds only Common Mistakes and the closing line. This was already the case in Rev 00, was not flagged by QA, and is unchanged.
+- The final check of Cambria/Calibri rendering in Microsoft Word was not possible here.

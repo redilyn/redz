@@ -499,9 +499,9 @@ Register: 216 items; key distribution A/B/C/D = 53/54/55/54 (max 25.5%). Per-Sel
 ## Section 5 - Change Log
 
 - v1 (2026-11-29): initial issue, stage complete. CBLM Revision 00 (235 PDF pages), CLM, outline and Self-Check register. Module number 6 assumed (Common 1-3, Core 1-2 = 4-5).
-- v2 (2026-11-29): reissued with CBLM Revision 01 after QA (QA_CS-AFF611321.md, 1 Major, 13 Minor). Changes:
+- v2 (2026-11-29): reissued with CBLM Revision 01 (236 PDF pages: front matter i-v, body 1-231; TOC 63 entries, 0 mismatches) after QA (QA_CS-AFF611321.md, 1 Major, 13 Minor). Changes:
   - MJ1: mat-tray medium remodelled with the 0.5 cm cover: fill 81.2 L + cover 20.3 L = 101.5 L, + 5% spillage = 106.6 L, prepared as 108 L (81 L soil + 27 L CRH); one-fifth (about 22 L) set aside for the cover. IS 6.3-6 (text, table, image, SC item 2), TS 6.3-3, JS 6-3, PCC 6-3 #5 updated.
-  - m1: answer letters re-placed so that per-Self-Check counts vary (3/2/2/1 or 3/3/1/1; none 2/2/2/2); overall A/B/C/D = 53/54/55/54. Register in Section 4 regenerated (all keys changed position).
+  - m1: answer letters re-placed so that per-Self-Check counts vary (3/2/2/1 or 3/3/1/1; none 2/2/2/2); overall A/B/C/D = 53/54/55/54. Register in Section 4 regenerated from the build data and re-checked against the final CBLM (216/216 stems and keys match).
   - m11: 28 weak distractors in 23 items replaced with plausible misconceptions (stems unchanged except IS 6.2-2 item 6, now specifies a broadcast field, and IS 6.3-6 item 2, now 108 L).
   - m2: plant density target per sowing method: broadcasting at least 150 plants/m2; drum seeder (40 kg/ha) about 100 plants/m2 (about 20 per meter of row), computed 160 x 0.90 x about 0.70; alternative of 60 kg/ha if a single 150 target is kept. Flagged for expert validation (IS 6.2-2, IS 6.2-4, TS 6.2-4, TS 6.2-5, JS 6-1).
   - m3: field-case paragraphs added to IS 6.1-2, 6.1-4, 6.2-6, 6.4-1 (and 6.3-4, 6.4-4, 6.5-4 for margin).
