@@ -188,3 +188,41 @@
 5. **(Minor) 4 and 9:** add an indicative milling-grain drying-air ceiling, and separate the seed-certification moisture limit from the 12% storage target.
 6. **(Minor) 3 and 5:** change "5 April" to "4 April" and "449" to "450 kg/ha"; add the 11:00 log row and shut the heat off at about 14.8%.
 7. **(Minor) 7, 8 and 10:** add the calibration paragraph for RK 3.9; correct the PC 3.1 coverage row; add the clutch-sequence PCC line.
+
+## Fix Log (Rev 01)
+
+- **Applied:** 2026-11-29. The CBLM is now Revision No. 01 (cover and footer). It was rebuilt from the source scripts, not hand-patched. The Revision 00 scripts and files are backed up in the session scratchpad (`core323_rev00_backup/`).
+- **Companions:** the CLM was regenerated. The UC Handoff was reissued as `UC_HANDOFF_Inbred_Rice_Production_Level_II_Conduct_Harvest_and_Postharvest_Operation_v2.md`, with the register regenerated and a v2 change-log entry. v1 was deleted from the folder and stays in git history.
+- **Verification**
+  - LibreOffice render: 193 pp (body 188), the same as Rev 00.
+  - TOC: all 50 PAGEREF entries match the render.
+  - Every IS is 3 pp, every SC with its Answer Key 2 pp, every TS 2 pp, every TS PCC 1 p, and every JS 3 pp with a 2-p PCC.
+  - Both docx files pass `validate.py`.
+  - Answer keys recounted from the final docx: A 48 / B 49 / C 47 / D 48 (largest share 26%, at most 3 per SC). These are unchanged.
+  - Register: 192/192 stems and keys match the docx.
+  - All `calc.py` assertions pass, including the new ones for the drying log, the 450 kg/ha value and the heat-off rule.
+
+| # | Finding | Status | Location / change |
+|---|---|---|---|
+| M1 | Lot P-3 data conflict | **Fixed** | TS 8.3-1, 8.3-2 and 8.3-3 Practice data and the IS 8.4-3 sample drying log now use **Lot C-1** (pooled training-farm palay, 612 kg threshed → 600 kg cleaned → 544.19 kg dried, 11 bags). No figures changed. Lot P-3 remaining occurrences: TS 8.1-1, IS 8.2-7, TS 8.2-1, TS 8.2-2, IS 8.4-2 straw log, IS 8.4-3 Example 1, TS 8.4-2 and JS 8-1. All are consistent at 248 kg / 224.93 kg / 5 bags. A note was added to Assumptions and Flags ("Training-plot scale"). CLM and Handoff had no lot data. |
+| 1 | "correctly" in 10 PCC criteria | **Fixed** | Each criterion now states its observable value, for example "Did I compute a maturity index of 85.0%?" and "...the Quality Checkpoint yield (4,835 kg/ha for the expected weights)?". The 10 criteria are PCC 8.1-1 #7 (22 to 25 September), 8.2-1 (85.0%, 22.9%), 8.3-1 (1.96%), 8.4-2 (4,499 kg/ha, 23.07 kg), JS 8-1 (4,499 kg/ha), JS 8-2 (4,835 kg/ha, 141.28 kg) and JS 8-3 (4,189 kg/ha). The tolerated JS 8-1 "stones and soil" line was split into two, so there are 357 criteria. Internal Audit item 10 was rewritten to state that every criterion is a single action with no "correctly". |
+| 2 | IS 8.2-8 hand signals vs ASABE S351 | **Fixed** (attribution removed) | The table header and introduction now describe a "sample farm-agreed set", explicitly not copied from ASABE S351. S351 is mentioned only as an example of published standards, and the reference is kept. The worked example now ends with "stop" when the auger is over the trailer. Flags: "validate the raise and lower equipment signals in particular". CLM Technology cell changed to "hand signals (farm-agreed set)". |
+| 3 | Date and rounding nits | **Fixed** | SC 8.1-3 item 4 option is now "4 April", and the rationale shows 5 March + 30 days = 4 April (key letter unchanged). IS 8.3-6 common-error table now reads 450 kg/ha, computed as round(224.93 ÷ 500 × 1,000) = 450 and asserted in calc.py. |
+| 4 | No milling drying-air ceiling | **Fixed** (flagged) | IS 8.3-1 Drying Requirements adds an indicative ceiling of about 43 to 45°C for a flatbed dryer, higher in some recirculating dryers per the manual and PAES. The same is added to the IS 8.3-3 milling/seed table, TS 8.3-2 step 9 and the TS 8.3-2 Quality Checkpoint (at most about 45°C). Listed in Flags for expert validation. |
+| 5 | IS 8.4-3 sample drying log | **Fixed** | Hourly rows 11:00 (18.2%) and 13:00 (15.9%) were added. Heat is now off at 14:00 at 14.8%, which is 0.8 point above target and within the 0.5 to 1 point rule. The cooled reading is 14.0% at 14:30. The text below the log states the shut-off. Averages are computed and asserted in calc.py. |
+| 6 | Unverified claims tested as fact | **Fixed** (reworded and flagged) | The stems of SC 8.2-2 item 3 and SC 8.2-3 item 2 now begin "According to this Information Sheet…". Both items are listed in Flags for confirmation against current PhilRice and PhilMech sources. Options and keys are unchanged. |
+| 7 | Thin RK 3.9 / RK 4.5 | **Fixed** | IS 8.3-2 gains the subtitle "Checking Machine Settings and Gauges". It covers the dryer thermometer and controller against a reference thermometer (tolerance about 2°C, flagged), thresher and combine drum speed, concave clearance and fan/sieve settings with a test run, and cleaner screens and air shutter, all logged. The IS 8.3-2 objective was broadened to match. RK 4.5: the IS 8.4-3 paragraph "Hand Signals and Communication in Recording" now cross-references the IS 8.2-8 farm-agreed signal set. |
+| 8 | PC 3.1 coverage row | **Fixed** | The Coverage Table row for 3.1 now reads "TS 8.3-2; JS 8-2, 8-3" (JS 8-1 removed). The Handoff Section 3 JS 8-1 trace now reads "all E1-E4 PCs except E3-PC1 (solar drying, RoV 4.1)". |
+| 9 | Seed moisture: storage target vs certification limit | **Fixed** (flagged) | IS 8.3-1 table, IS 8.3-3 table and JS 8-3 data now distinguish the 12% good-practice storage target from the seed-certification maximum, often cited as 14%, to be verified with the current BPI-NSQCS standard. Added to Flags. |
+| 10 | TS 8.2-3 PCC clutch and header | **Fixed** | PCC 8.2-3 adds "Did I engage the threshing clutch before the header clutch?" and "Did I raise the header before travelling to unload?". TS 8.2-3 step 18 now reads "Raise the header and drive to the unloading point…". |
+| Opt. | Assessor note on clean/dry order | **Fixed** | Assumptions and Flags ("Sequence of cleaning and drying") now says that assessors accept either order, provided both PCs are demonstrated. |
+| Coord. | CLM "STEM Knowledge (Disciplinary)" header duplicated | **Fixed** | In clm.py, header cells are now cleared of the empty default run before the bold run is added, and the overwrite of `runs[0]` was removed. The regenerated CLM contains the heading once. |
+
+**Remaining issues**
+- These values are still marked for industry expert validation in Assumptions and Flags:
+  - the milling drying-air ceiling of 43 to 45°C
+  - the seed-certification moisture limit
+  - the dryer thermometer tolerance
+  - the farm-agreed raise and lower signals
+  - the two reworded Self-Check items
+- LibreOffice may omit the odd-page blank before Module Content; Word inserts it. Refresh fields in Word after opening.
