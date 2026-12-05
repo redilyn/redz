@@ -1,0 +1,280 @@
+{
+  "updated": "2026-12-05",
+  "qualifications": [
+    {
+      "id": "inbred-rice-production-nc2",
+      "sector": "Agriculture, Forestry and Fishery",
+      "qualification": "Inbred Rice Production",
+      "level": "NC II",
+      "notes": "Basic competencies are not included. Proposed hours are drafts; verify against the CBC.",
+      "bundles": [
+        {
+          "label": "All Word files (Common and Core), .zip",
+          "file": "Inbred_Rice_Production_LII_Word_Files.zip"
+        },
+        {
+          "label": "Complete CBLM package Rev 01, .zip",
+          "file": "Inbred_Rice_Production_LII_CBLM_Package_Rev01.zip"
+        }
+      ],
+      "units": [
+        {
+          "module": 1,
+          "code": "AFF321201",
+          "title": "Apply Safety Measures in Farm Operations",
+          "competencyType": "Common",
+          "learningOutcomes": 3,
+          "proposedHours": 24,
+          "revision": "Rev 01",
+          "status": "Ready for expert validation",
+          "documents": [
+            {
+              "type": "CBLM",
+              "label": "Competency-Based Learning Material",
+              "file": "cblm/AFF321201_Apply_Safety_Measures_in_Farm_Operations_CBLM.docx"
+            },
+            {
+              "type": "CLM",
+              "label": "Curriculum/Learning Material",
+              "file": "cblm/AFF321201_Apply_Safety_Measures_in_Farm_Operations_CLM.docx"
+            },
+            {
+              "type": "Handoff",
+              "label": "UC Handoff Package (v2)",
+              "file": "cblm/UC_HANDOFF_Inbred_Rice_Production_NCII_Apply_Safety_Measures_in_Farm_Operations_v2.md"
+            },
+            {
+              "type": "QA",
+              "label": "QA report and Rev 01 fix log",
+              "file": "cblm/QA_AFF321201.md"
+            }
+          ]
+        },
+        {
+          "module": 2,
+          "code": "AFF321202",
+          "title": "Use Farm Tools and Equipment",
+          "competencyType": "Common",
+          "learningOutcomes": 3,
+          "proposedHours": 16,
+          "revision": "Rev 01",
+          "status": "Ready for expert validation",
+          "documents": [
+            {
+              "type": "CBLM",
+              "label": "Competency-Based Learning Material",
+              "file": "cblm/AFF321202_Use_Farm_Tools_and_Equipment_CBLM.docx"
+            },
+            {
+              "type": "CLM",
+              "label": "Curriculum/Learning Material",
+              "file": "cblm/AFF321202_Use_Farm_Tools_and_Equipment_CLM.docx"
+            },
+            {
+              "type": "Handoff",
+              "label": "UC Handoff Package (v2)",
+              "file": "cblm/UC_HANDOFF_Inbred_Rice_Production_Level_II_Use_Farm_Tools_and_Equipment_v2.md"
+            },
+            {
+              "type": "QA",
+              "label": "QA report and Rev 01 fix log",
+              "file": "cblm/QA_AFF321202.md"
+            }
+          ]
+        },
+        {
+          "module": 3,
+          "code": "AFF321203",
+          "title": "Perform Estimation and Basic Calculation",
+          "competencyType": "Common",
+          "learningOutcomes": 2,
+          "proposedHours": 24,
+          "revision": "Rev 01",
+          "status": "Ready for expert validation",
+          "documents": [
+            {
+              "type": "CBLM",
+              "label": "Competency-Based Learning Material",
+              "file": "cblm/AFF321203_Perform_Estimation_and_Basic_Calculation_CBLM.docx"
+            },
+            {
+              "type": "CLM",
+              "label": "Curriculum/Learning Material",
+              "file": "cblm/AFF321203_Perform_Estimation_and_Basic_Calculation_CLM.docx"
+            },
+            {
+              "type": "Handoff",
+              "label": "UC Handoff Package (v2)",
+              "file": "cblm/UC_HANDOFF_Inbred_Rice_Production_Level_II_Perform_Estimation_and_Basic_Calculation_v2.md"
+            },
+            {
+              "type": "QA",
+              "label": "QA report and Rev 01 fix log",
+              "file": "cblm/QA_AFF321203.md"
+            }
+          ]
+        },
+        {
+          "module": 4,
+          "code": "CS-AFF611319",
+          "title": "Select Rice Variety",
+          "competencyType": "Core",
+          "learningOutcomes": 2,
+          "proposedHours": 40,
+          "revision": "Rev 01",
+          "status": "Ready for expert validation",
+          "documents": [
+            {
+              "type": "CBLM",
+              "label": "Competency-Based Learning Material",
+              "file": "cblm/core/CS-AFF611319_Select_Rice_Variety_CBLM.docx"
+            },
+            {
+              "type": "CLM",
+              "label": "Curriculum/Learning Material",
+              "file": "cblm/core/CS-AFF611319_Select_Rice_Variety_CLM.docx"
+            },
+            {
+              "type": "Handoff",
+              "label": "UC Handoff Package (v2)",
+              "file": "cblm/core/UC_HANDOFF_Inbred_Rice_Production_Level_II_Select_Rice_Variety_v2.md"
+            },
+            {
+              "type": "QA",
+              "label": "QA report and Rev 01 fix log",
+              "file": "cblm/core/QA_CS-AFF611319.md"
+            }
+          ]
+        },
+        {
+          "module": 5,
+          "code": "CS-AFF611320",
+          "title": "Perform Land Preparation",
+          "competencyType": "Core",
+          "learningOutcomes": 3,
+          "proposedHours": 83,
+          "revision": "Rev 01",
+          "status": "Ready for expert validation",
+          "documents": [
+            {
+              "type": "CBLM",
+              "label": "Competency-Based Learning Material",
+              "file": "cblm/core/CS-AFF611320_Perform_Land_Preparation_CBLM.docx"
+            },
+            {
+              "type": "CLM",
+              "label": "Curriculum/Learning Material",
+              "file": "cblm/core/CS-AFF611320_Perform_Land_Preparation_CLM.docx"
+            },
+            {
+              "type": "Handoff",
+              "label": "UC Handoff Package (v2)",
+              "file": "cblm/core/UC_HANDOFF_Inbred_Rice_Production_Level_II_Perform_Land_Preparation_v2.md"
+            },
+            {
+              "type": "QA",
+              "label": "QA report and Rev 01 fix log",
+              "file": "cblm/core/QA_CS-AFF611320.md"
+            }
+          ]
+        },
+        {
+          "module": 6,
+          "code": "CS-AFF611321",
+          "title": "Establish Rice Crops",
+          "competencyType": "Core",
+          "learningOutcomes": 5,
+          "proposedHours": 94,
+          "revision": "Rev 01",
+          "status": "Ready for expert validation",
+          "documents": [
+            {
+              "type": "CBLM",
+              "label": "Competency-Based Learning Material",
+              "file": "cblm/core/CS-AFF611321_Establish_Rice_Crops_CBLM.docx"
+            },
+            {
+              "type": "CLM",
+              "label": "Curriculum/Learning Material",
+              "file": "cblm/core/CS-AFF611321_Establish_Rice_Crops_CLM.docx"
+            },
+            {
+              "type": "Handoff",
+              "label": "UC Handoff Package (v2)",
+              "file": "cblm/core/UC_HANDOFF_Inbred_Rice_Production_Level_II_Establish_Rice_Crops_v2.md"
+            },
+            {
+              "type": "QA",
+              "label": "QA report and Rev 01 fix log",
+              "file": "cblm/core/QA_CS-AFF611321.md"
+            }
+          ]
+        },
+        {
+          "module": 7,
+          "code": "CS-AFF611322",
+          "title": "Care and Maintain Rice Crops",
+          "competencyType": "Core",
+          "learningOutcomes": 5,
+          "proposedHours": 96,
+          "revision": "Rev 01",
+          "status": "Ready for expert validation",
+          "documents": [
+            {
+              "type": "CBLM",
+              "label": "Competency-Based Learning Material",
+              "file": "cblm/core/CS-AFF611322_Care_and_Maintain_Rice_Crops_CBLM.docx"
+            },
+            {
+              "type": "CLM",
+              "label": "Curriculum/Learning Material",
+              "file": "cblm/core/CS-AFF611322_Care_and_Maintain_Rice_Crops_CLM.docx"
+            },
+            {
+              "type": "Handoff",
+              "label": "UC Handoff Package (v2)",
+              "file": "cblm/core/UC_HANDOFF_Inbred_Rice_Production_Level_II_Care_and_Maintain_Rice_Crops_v2.md"
+            },
+            {
+              "type": "QA",
+              "label": "QA report and Rev 01 fix log",
+              "file": "cblm/core/QA_CS-AFF611322.md"
+            }
+          ]
+        },
+        {
+          "module": 8,
+          "code": "CS-AFF611323",
+          "title": "Conduct Harvest and Postharvest Operation",
+          "competencyType": "Core",
+          "learningOutcomes": 4,
+          "proposedHours": 88,
+          "revision": "Rev 01",
+          "status": "Ready for expert validation",
+          "documents": [
+            {
+              "type": "CBLM",
+              "label": "Competency-Based Learning Material",
+              "file": "cblm/core/CS-AFF611323_Conduct_Harvest_and_Postharvest_Operation_CBLM.docx"
+            },
+            {
+              "type": "CLM",
+              "label": "Curriculum/Learning Material",
+              "file": "cblm/core/CS-AFF611323_Conduct_Harvest_and_Postharvest_Operation_CLM.docx"
+            },
+            {
+              "type": "Handoff",
+              "label": "UC Handoff Package (v2)",
+              "file": "cblm/core/UC_HANDOFF_Inbred_Rice_Production_Level_II_Conduct_Harvest_and_Postharvest_Operation_v2.md"
+            },
+            {
+              "type": "QA",
+              "label": "QA report and Rev 01 fix log",
+              "file": "cblm/core/QA_CS-AFF611323.md"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
